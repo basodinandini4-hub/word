@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel Word Scramble - Separate Files</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div class="game-container">
+        <h1>🌸 Word Scramble 🌸</h1>
+        <div class="score">Score: <span id="score">0</span></div>
+        
+        <div class="scrambled-word" id="scrambledWord"></div>
+        
+        <div class="hint">Hint: <span id="hint"></span></div>
+        
+        <div class="input-container">
+            <input type="text" id="wordInput" placeholder="Unscramble the word..." maxlength="12">
+        </div>
+        
+        <div class="buttons">
+            <button class="refresh-btn" onclick="refreshWord()">🔄 New Word</button>
+            <button class="check-btn" onclick="checkWord()">✅ Check</button>
+        </div>
+        
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
